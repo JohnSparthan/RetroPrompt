@@ -1,0 +1,232 @@
+[
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-python",
+    "VERSION": "3.14.10-4",
+    "FILENAME": "mingw-w64-ucrt-x86_64-python-3.14.10-4-any.pkg.tar.zst",
+    "LICENSE": "spdx:PSF-2.0",
+    "SHA256SUM": "d732afaa3576d3c46d1760ad33ec4f3c7e6a39240891f09026b341bbd049aed8",
+    "BASE": "mingw-w64-python",
+    "URL": "https://www.python.org/",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-cc-libs\nmingw-w64-ucrt-x86_64-bzip2\nmingw-w64-ucrt-x86_64-expat\nmingw-w64-ucrt-x86_64-libffi\nmingw-w64-ucrt-x86_64-mpdecimal\nmingw-w64-ucrt-x86_64-ncurses\nmingw-w64-ucrt-x86_64-openssl\nmingw-w64-ucrt-x86_64-sqlite\nmingw-w64-ucrt-x86_64-tcl\nmingw-w64-ucrt-x86_64-tk\nmingw-w64-ucrt-x86_64-tzdata\nmingw-w64-ucrt-x86_64-xz\nmingw-w64-ucrt-x86_64-zlib\nmingw-w64-ucrt-x86_64-zstd"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-python-cryptography",
+    "VERSION": "51.0.1-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-python-cryptography-51.0.1-1-any.pkg.tar.zst",
+    "LICENSE": "spdx:BSD-3-Clause OR Apache-2.0",
+    "SHA256SUM": "601e00d4e9412da86defc9674b66a648c53b89cc83685b292601c16d68f6edb6",
+    "BASE": "mingw-w64-python-cryptography",
+    "URL": "https://cryptography.io/",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-python\nmingw-w64-ucrt-x86_64-python-cffi\nmingw-w64-ucrt-x86_64-openssl"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-python-cffi",
+    "VERSION": "2.1.1-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-python-cffi-2.1.1-1-any.pkg.tar.zst",
+    "LICENSE": "spdx:MIT",
+    "SHA256SUM": "051bd2f9c9eb7e547b5543665f2d133f0b623ac1a77aa1a81840505f8bb26d6a",
+    "BASE": "mingw-w64-python-cffi",
+    "URL": "https://cffi.readthedocs.io/",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-libffi\nmingw-w64-ucrt-x86_64-python\nmingw-w64-ucrt-x86_64-python-pycparser"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-python-pycparser",
+    "VERSION": "3.12-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-python-pycparser-3.12-1-any.pkg.tar.zst",
+    "LICENSE": "spdx:BSD-3-Clause",
+    "SHA256SUM": "d60c07d8f6e5cb677c736dbfb6fe9eeae6ec0715bfa0a05e751e7741bab9ae89",
+    "BASE": "mingw-w64-python-pycparser",
+    "URL": "https://github.com/eliben/pycparser",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-python"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-libffi",
+    "VERSION": "3.8.3-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-libffi-3.8.3-1-any.pkg.tar.zst",
+    "LICENSE": "spdx:MIT",
+    "SHA256SUM": "b34142533d04a900377450afd19f634a520cb2bd22d44ab42bdd6de4c35191f5",
+    "BASE": "mingw-w64-libffi",
+    "URL": "https://sourceware.org/libffi",
+    "DEPENDS": null
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-tk",
+    "VERSION": "8.6.18-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-tk-8.6.18-1-any.pkg.tar.zst",
+    "LICENSE": "custom",
+    "SHA256SUM": "bfa011886032962833ddc93ae9b508798ec56625b9093cc6d0ff5c95507c79c6",
+    "BASE": "mingw-w64-tk",
+    "URL": "https://tcl-lang.org/",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-tcl>=8.6.18"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-tcl",
+    "VERSION": "8.6.18-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-tcl-8.6.18-1-any.pkg.tar.zst",
+    "LICENSE": "custom",
+    "SHA256SUM": "0c3a50ea5be8c5190e58a1fdc46c09f8113ad1b855745875646b7a78a02215df",
+    "BASE": "mingw-w64-tcl",
+    "URL": "https://tcl-lang.org/",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-zlib"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-tzdata",
+    "VERSION": "2026f-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-tzdata-2026f-1-any.pkg.tar.zst",
+    "LICENSE": "custom: public domain",
+    "SHA256SUM": "dd8af2f770b3241d8c299343c12cd4d7e3b94c47195608158d28788a01575323",
+    "BASE": "mingw-w64-tzdata",
+    "URL": "https://www.iana.org/time-zones",
+    "DEPENDS": null
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-bzip2",
+    "VERSION": "1.0.8-4",
+    "FILENAME": "mingw-w64-ucrt-x86_64-bzip2-1.0.8-4-any.pkg.tar.zst",
+    "LICENSE": "custom",
+    "SHA256SUM": "f03a2174034ddd2d96cecd34f617c5f8e2ef86c812b8d2bb3b8875257f2c8bfa",
+    "BASE": "mingw-w64-bzip2",
+    "URL": "https://sourceware.org/bzip2/",
+    "DEPENDS": null
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-expat",
+    "VERSION": "2.11.0-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-expat-2.11.0-1-any.pkg.tar.zst",
+    "LICENSE": "spdx:MIT",
+    "SHA256SUM": "7bdbb4069fa5540252e03dd91e4914278d1f3735514da7adf45396fba071e7a7",
+    "BASE": "mingw-w64-expat",
+    "URL": "https://libexpat.github.io/",
+    "DEPENDS": null
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-mpdecimal",
+    "VERSION": "4.0.1-3",
+    "FILENAME": "mingw-w64-ucrt-x86_64-mpdecimal-4.0.1-3-any.pkg.tar.zst",
+    "LICENSE": "spdx:BSD-2-Clause",
+    "SHA256SUM": "abf25c3869ba5e5bc3b69fdeb6cd49b060fc1a64d0d2de10918adeae9630a68d",
+    "BASE": "mingw-w64-mpdecimal",
+    "URL": "https://www.bytereef.org/mpdecimal/index.html",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-cc-libs"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-ncurses",
+    "VERSION": "6.6-5",
+    "FILENAME": "mingw-w64-ucrt-x86_64-ncurses-6.6-5-any.pkg.tar.zst",
+    "LICENSE": "spdx:MIT",
+    "SHA256SUM": "1b06207bdd4fb14f9d227775d29527ffc06bb75d7457a4796e00c6480677c432",
+    "BASE": "mingw-w64-ncurses",
+    "URL": "https://www.gnu.org/software/ncurses/",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-cc-libs\nmingw-w64-ucrt-x86_64-pcre2\nmingw-w64-ucrt-x86_64-libsystre"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-openssl",
+    "VERSION": "4.1.1-2",
+    "FILENAME": "mingw-w64-ucrt-x86_64-openssl-4.1.1-2-any.pkg.tar.zst",
+    "LICENSE": "spdx:Apache-2.0",
+    "SHA256SUM": "13573870b96706a91d1670f641aaf9828d471105a272f14ef01eba9c9d66dfaf",
+    "BASE": "mingw-w64-openssl",
+    "URL": "https://openssl-library.org",
+    "DEPENDS": null
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-sqlite",
+    "VERSION": "3.54.1-2",
+    "FILENAME": "mingw-w64-ucrt-x86_64-sqlite-3.54.1-2-any.pkg.tar.zst",
+    "LICENSE": "PublicDomain",
+    "SHA256SUM": "be8941784d708ddd25b8702b32b194704233edb859ba4e6e6e109a51a3836c10",
+    "BASE": "mingw-w64-sqlite",
+    "URL": "https://www.sqlite.org/",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-tcl\nmingw-w64-ucrt-x86_64-zlib"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-xz",
+    "VERSION": "5.8.5-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-xz-5.8.5-1-any.pkg.tar.zst",
+    "LICENSE": "spdx:0BSD AND LGPL-2.1-or-later AND GPL-2.0-or-later",
+    "SHA256SUM": "7e4c5483916e2e8419c0804a570ddc1cf1e437f4ec88e245d8c4ebad8e30102d",
+    "BASE": "mingw-w64-xz",
+    "URL": "https://tukaani.org/xz",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-gettext-runtime"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-zlib",
+    "VERSION": "1.4-2",
+    "FILENAME": "mingw-w64-ucrt-x86_64-zlib-1.4-2-any.pkg.tar.zst",
+    "LICENSE": "spdx:Zlib",
+    "SHA256SUM": "172541cf5e2391a402f092104988699b0163129d22be1d6b4b201bfb84af6fcf",
+    "BASE": "mingw-w64-zlib",
+    "URL": "https://www.zlib.net/",
+    "DEPENDS": null
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-zstd",
+    "VERSION": "1.6.0-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-zstd-1.6.0-1-any.pkg.tar.zst",
+    "LICENSE": "spdx:BSD-3-Clause OR GPL-2.0-or-later",
+    "SHA256SUM": "d3595d9ea9f2f8dc40c497c7386a4a666479833d9b46cc3a4ea8b70cf524e0e5",
+    "BASE": "mingw-w64-zstd",
+    "URL": "https://facebook.github.io/zstd/",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-cc-libs"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-libjpeg-turbo",
+    "VERSION": "3.2.1-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-libjpeg-turbo-3.2.1-1-any.pkg.tar.zst",
+    "LICENSE": "custom:BSD-like",
+    "SHA256SUM": "8eed77c1e0d6de7f8822687f7b1dfa32cda09394806ef67b23399e63de1a92a6",
+    "BASE": "mingw-w64-libjpeg-turbo",
+    "URL": "https://libjpeg-turbo.virtualgl.org/",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-cc-libs"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-gcc-libs",
+    "VERSION": "16.2.0-7",
+    "FILENAME": "mingw-w64-ucrt-x86_64-gcc-libs-16.2.0-7-any.pkg.tar.zst",
+    "LICENSE": "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later",
+    "SHA256SUM": "6bbbd0cf94d8dbfae242d87f540d6a69623208cb1c63183cace0e9e1bb702786",
+    "BASE": "mingw-w64-gcc",
+    "URL": "https://gcc.gnu.org",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-cc-libs=16.2.0-7\nmingw-w64-ucrt-x86_64-libatomic=16.2.0-7\nmingw-w64-ucrt-x86_64-libgomp=16.2.0-7\nmingw-w64-ucrt-x86_64-libquadmath=16.2.0-7"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-libwinpthread",
+    "VERSION": "14.0.0.r777.g38da246f8-1",
+    "FILENAME": "mingw-w64-ucrt-x86_64-libwinpthread-14.0.0.r777.g38da246f8-1-any.pkg.tar.zst",
+    "LICENSE": "spdx:MIT AND BSD-3-Clause",
+    "SHA256SUM": "742c7fedbc9b519dca35186e19bd657ff5204b2b76f135bdcb9de1387ab0f146",
+    "BASE": "mingw-w64-winpthreads",
+    "URL": "https://www.mingw-w64.org/",
+    "DEPENDS": null
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-libgcc",
+    "VERSION": "16.2.0-7",
+    "FILENAME": "mingw-w64-ucrt-x86_64-libgcc-16.2.0-7-any.pkg.tar.zst",
+    "LICENSE": "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later",
+    "SHA256SUM": "bc0ae31c582e0847964b4c8c4b55bb2404a9b7ddce7ebf0b176b6693b76e0c62",
+    "BASE": "mingw-w64-gcc",
+    "URL": "https://gcc.gnu.org",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-libwinpthread"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-libstdc++",
+    "VERSION": "16.2.0-7",
+    "FILENAME": "mingw-w64-ucrt-x86_64-libstdc++-16.2.0-7-any.pkg.tar.zst",
+    "LICENSE": "spdx:GPL-3.0-or-later WITH GCC-exception-3.1 AND GFDL-1.3-or-later",
+    "SHA256SUM": "4dd4b216b0e92ffa160127dd50620372609e98cb219ff1c5dcb9b3fbfe153253",
+    "BASE": "mingw-w64-gcc",
+    "URL": "https://gcc.gnu.org",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-libgcc=16.2.0-7\nmingw-w64-ucrt-x86_64-libwinpthread\nmingw-w64-ucrt-x86_64-tzdata"
+  },
+  {
+    "NAME": "mingw-w64-ucrt-x86_64-pcre2",
+    "VERSION": "10.49-2",
+    "FILENAME": "mingw-w64-ucrt-x86_64-pcre2-10.49-2-any.pkg.tar.zst",
+    "LICENSE": "spdx:BSD-3-Clause",
+    "SHA256SUM": "44ca7a873b71f1e6ce2b7b671d60bc067249009bd6c732733caa822153ebc4f9",
+    "BASE": "mingw-w64-pcre2",
+    "URL": "https://pcre.org/",
+    "DEPENDS": "mingw-w64-ucrt-x86_64-bzip2\nmingw-w64-ucrt-x86_64-wineditline\nmingw-w64-ucrt-x86_64-zlib"
+  }
+]

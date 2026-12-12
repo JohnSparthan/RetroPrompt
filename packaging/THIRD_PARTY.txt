@@ -1,0 +1,56 @@
+RetroPrompt 1.0, original project code GPL-3.0-only.
+BearSSL 0.6: MIT. Client sources include the adapted ssl_engine.c.
+Windows 98 client and the Windows 11 launcher: GCC 14.2.0, GNU Binutils, mingw-w64 v12; see MINGW.TXT.
+The Windows 98 program uses MSVCRT and the Win32 ANSI APIs installed on the system.
+MinGW compiler sources: https://packages.debian.org/source/trixie/gcc-mingw-w64
+MinGW runtime sources: https://packages.debian.org/source/trixie/mingw-w64
+Windows 11 uses a private MSYS2 UCRT64 Python 3.14.10 distribution, with the console host
+copied unchanged under the name RetroPrompt_Relay.exe. See python/ for Python's license.
+Pillow 12.3.0: MIT-CMU. We build its image core from the upstream sources.
+Pillow source: https://files.pythonhosted.org/packages/source/p/pillow/pillow-12.3.0.tar.gz
+This software is based in part on the work of the Independent JPEG Group.
+Rust dependencies of cryptography: see the packaged CycloneDX SBOM and Rust/ notices.
+For self_cell we use Apache-2.0. liblzma is used under 0BSD and libzstd under BSD-3-Clause.
+GCC shared runtimes are accompanied by their original copyright/exception notices.
+Original MSYS2 source archives including package recipes: see upstream-sources.json.
+packages.json pins build inputs. Not every tool and library in these packages is distributed.
+
+Source distribution and notices
+-------------------------------
+RetroPrompt 1.0 original code (c) 2026 JohnSparthan, GPL-3.0-only.
+Distributed without warranty. See LICENSE. Third-party terms are retained.
+The same release provides RetroPrompt_1.0_Sources.zip with build scripts,
+adapted BearSSL sources and the Windows 11 launcher and relay sources.
+The GCC runtime source package for libgcc_s_seh-1.dll and libstdc++-6.dll
+is supplied separately in the same release as mingw-w64-gcc-16.2.0-7.src.tar.zst.
+It includes the GCC tarball, MSYS2 patches and PKGBUILD. See libgcc/ and
+libstdc++/ for GPLv3 and the GCC Runtime Library Exception 3.1.
+The complete list of MSYS2 source URLs and digests is in upstream-sources.json.
+The runtime contains selected files from the MSYS2 Python distribution.
+The Python console host was renamed. The standard library was trimmed.
+Python notices are under python/ and in CPython-3.14.10-notices.txt.
+The pip wheel under ensurepip includes its own vendored notices and source files.
+Cryptography is used under BSD-3-Clause. See its dist-info/licenses directory.
+OpenSSL and the Apache-licensed parts of Pillow use Apache-2.0, see openssl/.
+The project uses only the main Pillow extension with JPEG and zlib.
+Pillow src/libImaging/QuantOctree.c
+/* Copyright (c) 2010 Oliver Tonnhofer <olt@bogosoft.com>, Omniscale
+//
+// Permission is hereby granted, free of charge, to any person obtaining a copy
+// of this software and associated documentation files (the "Software"), to deal
+// in the Software without restriction, including without limitation the rights
+// to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+// copies of the Software, and to permit persons to whom the Software is
+// furnished to do so, subject to the following conditions:
+//
+// The above copyright notice and this permission notice shall be included in
+// all copies or substantial portions of the Software.
+//
+// THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+// IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+// FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+// AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+// LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+// OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+// THE SOFTWARE.
+*/

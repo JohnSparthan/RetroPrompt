@@ -1,0 +1,107 @@
+[
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-python-3.14.10-4.src.tar.zst",
+    "sha256": "230939e1e407180f7e1fe82cf3fdf311f145178541be1e19a91ea11f64dfd18e",
+    "recipe_sha256": "67520abb831f5396193f4dfca2a3cd904a62c0a048bf11a540061efaf8ac7b9b"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-python-cryptography-51.0.1-1.src.tar.zst",
+    "sha256": "7e9afba431a687db25b07d6835757c9378e5391df4b66d8382f8efb804389b61",
+    "recipe_sha256": "41a8501d2c45fd6089b718dcbadee4bf957a8fd9fa628503c9d514d0c5a0d728"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-python-cffi-2.1.1-1.src.tar.zst",
+    "sha256": "a9c3d0be964a0ecb9dd24857e05a8359a505275481220bd49a7fcaa2086f0434",
+    "recipe_sha256": "5678b2c842586aa5d6e3d855abe302460f13232504046c5e4fc6ef1a4a712da1"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-python-pycparser-3.12-1.src.tar.zst",
+    "sha256": "7c847602f419b01b4edd6521948f5da0dbeb8e374b04f9a72325fe58f2798c15",
+    "recipe_sha256": "f8f1aa5b21cb50a20ac085d56823b68609ec8e31637e1729317e6c981fba17b2"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libffi-3.8.3-1.src.tar.zst",
+    "sha256": "3739a70984138b1c3e87672d43320de2d7363f89f6d857c1fdf51786f7f64e42",
+    "recipe_sha256": "fe405c19ec22c3d6deb97955ce04f4f09691f570378b58e5eb28f55b32d40068"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-tk-8.6.18-1.src.tar.zst",
+    "sha256": "3aadf0976b1ac80e09014a9c928439f1988d8c0edbc02c43ad0ab2cb556fb068",
+    "recipe_sha256": "ab0b86b31a579f80d96e3bb4defa72f1c048baf99cd85751da8e229c53340fee"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-tcl-8.6.18-1.src.tar.zst",
+    "sha256": "8a56e7744b3ec4c5e2fc446edafab2fc7ac6494752e4e5091580720eddcd93ef",
+    "recipe_sha256": "42031fb8de7b2492df5105307db02fb64e762dc8496307962215ebe587224edc"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-tzdata-2026f-1.src.tar.zst",
+    "sha256": "755bf5b647580917d6b0ea72e56b1009fee7d4c1609d46667852cc4e8226913f",
+    "recipe_sha256": "712037750142e4be5a73150d809758012b1f92630c26b6ff5201b1e381f3ee70"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-bzip2-1.0.8-4.src.tar.zst",
+    "sha256": "fd9360917314d1cbccb3cb15ed8450d1e56b8a9f733b606504aba52c52159e54",
+    "recipe_sha256": "a82348d211ec09835b8d77de2e98d3153831a9389cdaf6cb8cfadf711096aa24"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-expat-2.11.0-1.src.tar.zst",
+    "sha256": "afc302f73fc25cde665ba49ab43f266d7943a86f57016bb7ac52e42548aca8ec",
+    "recipe_sha256": "152db174c1e06c6f6a85e5823c926243b3a294cb54342b4392ef9f6aeb24eb9c"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-mpdecimal-4.0.1-3.src.tar.zst",
+    "sha256": "918d8cc80927b07dda6a4ab285db6a0379841decd62ac26abb65887a61714880",
+    "recipe_sha256": "d5c145e734af93c89ab6326184d807e3cfce3338be59679ed71c86bd0b14d09f"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-ncurses-6.6-5.src.tar.zst",
+    "sha256": "add9f687692e06d1570e5bf570ed3aa464047b7845fb958712d09042a8e80f1e",
+    "recipe_sha256": "0625b4cb40c8ea9fc6b15d607b4562a2f06a87301e7bc26b4f7cbc27e8648be3"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-openssl-4.1.1-2.src.tar.zst",
+    "sha256": "999822025ce2175d2bc2f1b8bfbfe443a41c74f39c68652c60cf106f1a3ec82a",
+    "recipe_sha256": "bc9f0ec62061249d9b90373fb861f87fc119c11788daa5a656361345e928924d"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-sqlite-3.54.1-2.src.tar.zst",
+    "sha256": "23649421303f119dde442472845be6ae2973535324f74cbd6dc5ffd1ef0e0b38",
+    "recipe_sha256": "c0081315129fe2a0b7bab120e61695520ec4df917fc5faaa58ddc5f6b279bd37"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-xz-5.8.5-1.src.tar.zst",
+    "sha256": "6282f600288c6bcc476881abe892b47f3f8a5b17bec0f78eef4e17978a4935bc",
+    "recipe_sha256": "3c47b4b982a93b49a1e3cf24e1e52da110a79375c5217a1bef1bd5607f09fc46"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-zlib-1.4-2.src.tar.zst",
+    "sha256": "28415621a0f6c16bc20b0ce50cd1ae3632dd9f27bdc5776ab3ec18e8d2f00dcd",
+    "recipe_sha256": "0b3e1662608719a4a2f32134de74d361e39a2609d610a3cf0ed89b04104f61d4"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-zstd-1.6.0-1.src.tar.zst",
+    "sha256": "cbb7c46ed61864321b58e272f7330d8c9926d19697d79398d24c91c05e8d459d",
+    "recipe_sha256": "9558d19c21bf65bf624ace7b16dae56dbbbef8c48cc08ce973753491d9f9a7ab"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-libjpeg-turbo-3.2.1-1.src.tar.zst",
+    "sha256": "51227c796b31c2095028f60fde373241bab9c5f8498393f93af1af6d132a5b16",
+    "recipe_sha256": "9ef27ddc3f827a56906f6f777e480401e4aeae92398822a5f1ccd6663fb274e3"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-gcc-16.2.0-7.src.tar.zst",
+    "sha256": "bdd1b2cd820cd67d38b42a174180bdd589b80b97af1a8b042d6c4da9176bac93",
+    "recipe_sha256": "85344424bac9cbfb1da110d4c75989a69ff1a773d150b8ac8f339a9f2c41d0cc"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-winpthreads-14.0.0.r777.g38da246f8-1.src.tar.zst",
+    "sha256": "2692200da3a3d9561bace4f8e0782291e800fa802c4e0854acb278e96d2b702e",
+    "recipe_sha256": "b12eddadbcb8dd71e64c5c62d3865dcd2aa399e8eacc69a231357f86ea2db470"
+  },
+  {
+    "url": "https://repo.msys2.org/mingw/sources/mingw-w64-pcre2-10.49-2.src.tar.zst",
+    "sha256": "a0834cd8808867aaa3d0065eefcb12a2be09735a6c398c3da9301187e8517ead",
+    "recipe_sha256": "84a6c8899b4ff68a726340e1bc391b0f20432e3223bb5029c7600178dab7c547"
+  }
+]
