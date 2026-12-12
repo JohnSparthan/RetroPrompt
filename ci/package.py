@@ -10,6 +10,9 @@ from zipfile import ZipFile, ZIP_DEFLATED
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'out'
+# GitHub mounts the checkout with a different owner inside a job container.
+# Trust only this source root, for these read-only Git commands.
+GIT = ['git', '-c', f'safe.directory={ROOT}', '-C', str(ROOT)]
 
 
 def command(*args):
@@ -71,12 +74,12 @@ def main():
             archive.write(source, target)
 
     # Only tracked source files: no build cache, account information or generated data.
-    tracked = subprocess.check_output(['git', '-C', str(ROOT), 'ls-files', '-z']).decode().split('\0')
+    tracked = subprocess.check_output([*GIT, 'ls-files', '-z']).decode().split('\0')
     with ZipFile(OUT/'RetroPrompt_Sources.zip', 'w', ZIP_DEFLATED) as archive:
         for name in sorted(filter(None, tracked)):
             archive.write(ROOT/name, name)
     provenance = {
-        'commit': os.environ.get('GITHUB_SHA', command('git', '-C', str(ROOT), 'rev-parse', 'HEAD')),
+        'commit': os.environ.get('GITHUB_SHA', command(*GIT, 'rev-parse', 'HEAD')),
         'run_url': (f"https://github.com/{os.environ['GITHUB_REPOSITORY']}/actions/runs/"
                     f"{os.environ['GITHUB_RUN_ID']}" if 'GITHUB_RUN_ID' in os.environ else None),
         'signed': False,
