@@ -25,3 +25,37 @@ Pour le client seul, placer client/build-mingw/RetroPrompt.exe, LICENSE renommé
 Les chemins de compilation influencent les diagnostics intégrés à Pillow, la base de chargement et l’ordre des imports. Pour la comparaison binaire du 12 décembre 2026, le cache absolu du module était `/workspace/scratch/c44f2f5918cd/.build/ucrt` et les outils MinGW se trouvaient sous /tmp, avant le cache dans l’ordre lexicographique. Les dates et la compression du ZIP peuvent différer.
 
 Les sources MSYS2 de GCC sont jointes à la version publiée pour les bibliothèques libgcc et libstdc++. Décompresser le fichier .src.tar.zst et consulter mingw-w64-gcc/PKGBUILD pour les options UCRT64, les dépendances et les correctifs. La construction normale de RetroPrompt réutilise les paquets MSYS2 binaires vérifiés par packaging/fetch.py.
+
+## GitHub Actions (unsigned builds)
+
+The `Build and test unsigned packages` workflow (`.github/workflows/build.yml`)
+rebuilds the client, the Pillow core and the Windows 11 launcher on GitHub-hosted
+runners. It runs on pushes to `main`, pull requests and manual dispatches. The
+Debian cross-compiler/header/binutils versions and third-party archive hashes
+are pinned; action revisions are pinned to commit SHAs. The Debian base image
+and host runner receive updates, so this is not a promise of bit-identical ZIPs.
+A build fails rather than silently accepting a different pinned package.
+
+The workflow produces the public Win11 ZIP, the standalone Win98 ZIP, a source
+ZIP, `SHA256SUMS.txt` and `BUILD_PROVENANCE.json` (commit, run, tool versions,
+installed Debian packages and hashes of the packaged files). A second job on
+Windows Server 2022 verifies the downloaded hashes and runs the packaged
+Tk/image and relay self-tests offline. It needs no Codex account or API key.
+This automated test complements, but does not replace, real Win98/Win11 tests.
+
+Open **Actions → Build and test unsigned packages → Run workflow** to start a
+build manually. The run must show **both jobs successful** before using its
+artifact. Artifacts expire after 30 days; they are test outputs, not new GitHub
+Releases. The workflow has read-only repository permissions and never updates
+an existing release or tag.
+
+### SignPath preparation
+
+These artifacts establish GitHub Actions build provenance. They remain
+**unsigned**. No SignPath token or signing job is configured yet. Once the
+Foundation accepts the application, configure the approved project and artifact
+policy, obtain the maintainer's approval for the GitHub App permissions, and add
+the signing integration after successful tests. Only RetroPrompt's own client
+and launcher are signing candidates; bundled third-party executables are not
+silently treated as our own code. Re-check Win98 compatibility after signing.
+See https://docs.signpath.io/trusted-build-systems/github .

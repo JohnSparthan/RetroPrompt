@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+client/build-mingw/
+.ci-cache/
+out/

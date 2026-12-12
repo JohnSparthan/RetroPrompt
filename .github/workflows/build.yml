@@ -1,0 +1,87 @@
+name: Build and test unsigned packages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build Windows packages from source
+    runs-on: ubuntu-24.04
+    container: debian:trixie-slim
+    timeout-minutes: 30
+    steps:
+      - name: Install pinned cross-compilers
+        shell: bash
+        run: |
+          set -euo pipefail
+          apt-get update
+          apt-get install -y --no-install-recommends \
+            ca-certificates curl git python3 tar zstd binutils \
+            gcc-mingw-w64-i686-win32=14.2.0-19+27+b1 \
+            gcc-mingw-w64-x86-64-win32=14.2.0-19+27+b1 \
+            mingw-w64-i686-dev=12.0.0-5 \
+            mingw-w64-x86-64-dev=12.0.0-5 \
+            binutils-mingw-w64-i686=2.44-3+12+b1 \
+            binutils-mingw-w64-x86-64=2.44-3+12+b1
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Compile the Windows 98 client
+        run: python3 client/build.py
+      - name: Fetch and verify pinned dependencies
+        run: python3 packaging/fetch.py .ci-cache
+      - name: Compile the minimal Pillow module
+        run: python3 packaging/pillow_core.py .ci-cache/pillow-12.3.0 .ci-cache/parts .ci-cache/_imaging.pyd
+      - name: Build the public Windows 11 package
+        run: python3 assemble.py .ci-cache out/RetroPrompt_1.0_Win11_Public.zip
+      - name: Check packages and record build provenance
+        run: python3 ci/package.py
+      - name: Store unsigned build artifacts
+        id: unsigned
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: RetroPrompt-unsigned-${{ github.sha }}
+          path: out/
+          if-no-files-found: error
+          retention-days: 30
+          compression-level: 0
+
+  windows-test:
+    name: Test the packaged Windows runtime offline
+    needs: build
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: RetroPrompt-unsigned-${{ github.sha }}
+          path: artifacts
+      - name: Verify the downloaded archives
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          foreach ($line in Get-Content artifacts/SHA256SUMS.txt) {
+            $digest, $name = $line -split '  ', 2
+            $actual = (Get-FileHash (Join-Path artifacts $name) -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($actual -ne $digest) { throw "SHA256 mismatch: $name" }
+          }
+          Expand-Archive artifacts/RetroPrompt_1.0_Win11_Public.zip -DestinationPath package
+      - name: Test graphics, TLS, SQLite and backup/restore without a ChatGPT account
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          Set-Location package
+          & .\runtime\bin\RetroPrompt_Relay.exe -E -s -B app\check_runtime.py
+          if ($LASTEXITCODE -ne 0) { throw "Graphics check failed: $LASTEXITCODE" }
+          & .\runtime\bin\RetroPrompt_Relay.exe -E -s -B app\relay.py --data-dir donnees --self-test
+          if ($LASTEXITCODE -ne 0) { throw "Relay self-test failed: $LASTEXITCODE" }
